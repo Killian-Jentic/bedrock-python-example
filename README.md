@@ -1,4 +1,4 @@
-# Headless Claude Code with AWS Bedrock
+# Claude APIs with AWS Bedrock
 
 Example configuration for using Claude APIs via AWS Bedrock.
 
