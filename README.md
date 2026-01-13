@@ -43,7 +43,6 @@ uv run python bedrock_example.py "Your prompt here"
 
 | Variable | Description | Example |
 |----------|-------------|---------|
-| `CLAUDE_CODE_USE_BEDROCK` | Enable Bedrock mode | `1` |
 | `AWS_REGION` | AWS region for Bedrock | `eu-west-1` |
 | `ANTHROPIC_MODEL` | Claude model ID | `anthropic.claude-3-haiku-20240307-v1:0` |
 | `AWS_PROFILE` | AWS profile name (optional) | `default` |
